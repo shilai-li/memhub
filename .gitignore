@@ -1,0 +1,22 @@
+# Build outputs and local scratch
+/target
+/tmp
+
+# Secrets and key material
+.env
+.env.*
+*.pem
+*.key
+
+# Rust backups and coverage artifacts
+**/*.rs.bk
+*.profraw
+*.profdata
+
+# OS and editor files
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/

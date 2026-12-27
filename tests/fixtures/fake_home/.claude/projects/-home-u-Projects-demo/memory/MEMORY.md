@@ -1,0 +1,1 @@
+- [User role](user-role.md) — runs agent VMs, read-only first
